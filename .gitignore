@@ -1,0 +1,16 @@
+# Release archives are attached to GitHub Releases, not committed.
+release/
+*.zip
+
+# Python / build caches
+__pycache__/
+*.pyc
+_tmp*/
+_post*
+
+# QA scratch
+_qa*/
+
+# OS
+.DS_Store
+Thumbs.db

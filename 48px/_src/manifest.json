@@ -1,0 +1,1276 @@
+{
+  "name": "Gemini 紫猫指针 v2 · 48px 小号版",
+  "version": "2.0.0",
+  "edition": "48px 小号版",
+  "native_size": 64,
+  "master_size": 64,
+  "display_size": 48,
+  "logical_size": 32,
+  "scale": 2,
+  "display_scale": 0.75,
+  "source": "D:\\AI-Studio\\05-gemini-cat-cursors-v2",
+  "source_note": "小号版把 18 个游标文件（12 枚 64×64 动效帧 + 6 枚 32/64 双档静态 .cur）装入 48px 档，CursorBaseSize=48；由 Windows 对 64px 原稿等比缩放并平滑显示。",
+  "display_note": "preview_assets 里的 48×48 图是用 LoadImageW(48,48)+DrawIconEx 从游标文件实机采集的 48 档显示画面（黑/白双底反解 straight alpha）。",
+  "master_note": "master_assets 是从 .ani/.cur 的 64×64 帧直接解码出的清晰原稿，供预览页的大图展示；48 档实际由 Windows 缩放，预览的悬停光标与 48px 小样仍使用 preview_assets 的实机 48 档采集帧。",
+  "capture": {
+    "cursor_base_size": 48,
+    "accessibility_cursor_size": 2,
+    "sm_cxcursor_at_capture": 32,
+    "note": "48×48 帧与 48 档热点在系统激活 48 档（CursorBaseSize=48）时采集；Windows 的 48 档缩放取决于当前激活档位，换到 64/96 后 LoadImageW(48) 会走另一条缩放路径。"
+  },
+  "counts": {
+    "files": 18,
+    "roles": 17,
+    "animated": 12,
+    "static": 6,
+    "extra": 1,
+    "frames": 144
+  },
+  "geometry": {
+    "master_arrow_px": [
+      22,
+      32
+    ],
+    "master_cat_px": [
+      28,
+      22
+    ],
+    "master_gap_px": [
+      6,
+      4
+    ],
+    "master_hotspot": [
+      2,
+      2
+    ],
+    "display_hotspot": [
+      1,
+      1
+    ],
+    "display_arrow_bbox": [
+      0,
+      0,
+      20,
+      27
+    ],
+    "display_arrow_px": [
+      20,
+      27
+    ],
+    "display_cat_bbox": [
+      21,
+      27,
+      45,
+      47
+    ],
+    "display_cat_px": [
+      24,
+      20
+    ],
+    "display_bbox": [
+      0,
+      0,
+      45,
+      47
+    ],
+    "display_components": 2
+  },
+  "cursors": [
+    {
+      "key": "arrow",
+      "index": 1,
+      "filename": "01_arrow.ani",
+      "title": "紫猫随行 · 正常选择",
+      "short": "紫猫随行",
+      "subtitle": "Arrow · 主指针",
+      "roles": [
+        "Arrow"
+      ],
+      "role_label": "Arrow",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 20,
+      "jiffies": 9,
+      "delay_ms": 150.0,
+      "duration_ms": 3000.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        1,
+        1
+      ],
+      "master_hotspot": [
+        2,
+        2
+      ],
+      "hotspot": [
+        1,
+        1
+      ],
+      "note": "经典白描边像素箭头守着左上，原比例紫猫跟在右下；20 帧里它会眨眼、抖耳、抬头、摇尾巴。",
+      "motion": "箭头稳稳停在左上；右下的紫猫眨眼、抖耳、抬头，尾巴轻轻摇。20 帧一轮 3.0 秒。",
+      "tip": "舞台背景的默认指针：箭头在左上，紫猫在右下，虚线环的位置就是热点（1, 1）。",
+      "tags": [
+        "眨眼",
+        "抖耳",
+        "点头",
+        "摇尾",
+        "抬头"
+      ],
+      "preview_files": [
+        "preview_assets/arrow/arrow_00.png",
+        "preview_assets/arrow/arrow_01.png",
+        "preview_assets/arrow/arrow_02.png",
+        "preview_assets/arrow/arrow_03.png",
+        "preview_assets/arrow/arrow_04.png",
+        "preview_assets/arrow/arrow_05.png",
+        "preview_assets/arrow/arrow_06.png",
+        "preview_assets/arrow/arrow_07.png",
+        "preview_assets/arrow/arrow_08.png",
+        "preview_assets/arrow/arrow_09.png",
+        "preview_assets/arrow/arrow_10.png",
+        "preview_assets/arrow/arrow_11.png",
+        "preview_assets/arrow/arrow_12.png",
+        "preview_assets/arrow/arrow_13.png",
+        "preview_assets/arrow/arrow_14.png",
+        "preview_assets/arrow/arrow_15.png",
+        "preview_assets/arrow/arrow_16.png",
+        "preview_assets/arrow/arrow_17.png",
+        "preview_assets/arrow/arrow_18.png",
+        "preview_assets/arrow/arrow_19.png"
+      ],
+      "master_files": [
+        "master_assets/arrow/arrow_00.png",
+        "master_assets/arrow/arrow_01.png",
+        "master_assets/arrow/arrow_02.png",
+        "master_assets/arrow/arrow_03.png",
+        "master_assets/arrow/arrow_04.png",
+        "master_assets/arrow/arrow_05.png",
+        "master_assets/arrow/arrow_06.png",
+        "master_assets/arrow/arrow_07.png",
+        "master_assets/arrow/arrow_08.png",
+        "master_assets/arrow/arrow_09.png",
+        "master_assets/arrow/arrow_10.png",
+        "master_assets/arrow/arrow_11.png",
+        "master_assets/arrow/arrow_12.png",
+        "master_assets/arrow/arrow_13.png",
+        "master_assets/arrow/arrow_14.png",
+        "master_assets/arrow/arrow_15.png",
+        "master_assets/arrow/arrow_16.png",
+        "master_assets/arrow/arrow_17.png",
+        "master_assets/arrow/arrow_18.png",
+        "master_assets/arrow/arrow_19.png"
+      ],
+      "poster_frame": 0,
+      "badge": "20 帧 · 动态",
+      "tag": ".ani · 20 帧",
+      "fmt": ".ani · 20 帧 · 150 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "help",
+      "index": 2,
+      "filename": "02_help.ani",
+      "title": "歪头问号 · 帮助选择",
+      "short": "歪头问号",
+      "subtitle": "Help · 帮助",
+      "roles": [
+        "Help"
+      ],
+      "role_label": "Help",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 12,
+      "jiffies": 9,
+      "delay_ms": 150.0,
+      "duration_ms": 1800.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        1,
+        1
+      ],
+      "master_hotspot": [
+        2,
+        2
+      ],
+      "hotspot": [
+        1,
+        1
+      ],
+      "note": "歪头好奇地看过来，淡紫色小问号在右上轻轻浮动；紫猫配合地眨眼、抖耳。",
+      "motion": "小问号上下轻浮，紫猫歪着头卖萌，偶尔抖一下耳朵、慢慢眨眼。12 帧一轮 1.8 秒。",
+      "tip": "把鼠标移到舞台右上角的「?」上：小问号在飘，歪头猫在下面看着你。",
+      "tags": [
+        "歪头",
+        "问号轻浮",
+        "眨眼"
+      ],
+      "preview_files": [
+        "preview_assets/help/help_00.png",
+        "preview_assets/help/help_01.png",
+        "preview_assets/help/help_02.png",
+        "preview_assets/help/help_03.png",
+        "preview_assets/help/help_04.png",
+        "preview_assets/help/help_05.png",
+        "preview_assets/help/help_06.png",
+        "preview_assets/help/help_07.png",
+        "preview_assets/help/help_08.png",
+        "preview_assets/help/help_09.png",
+        "preview_assets/help/help_10.png",
+        "preview_assets/help/help_11.png"
+      ],
+      "master_files": [
+        "master_assets/help/help_00.png",
+        "master_assets/help/help_01.png",
+        "master_assets/help/help_02.png",
+        "master_assets/help/help_03.png",
+        "master_assets/help/help_04.png",
+        "master_assets/help/help_05.png",
+        "master_assets/help/help_06.png",
+        "master_assets/help/help_07.png",
+        "master_assets/help/help_08.png",
+        "master_assets/help/help_09.png",
+        "master_assets/help/help_10.png",
+        "master_assets/help/help_11.png"
+      ],
+      "poster_frame": 0,
+      "badge": "12 帧 · 动态",
+      "tag": ".ani · 12 帧",
+      "fmt": ".ani · 12 帧 · 150 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "working",
+      "index": 3,
+      "filename": "03_working.ani",
+      "title": "小步巡游 · 后台运行",
+      "short": "小步巡游",
+      "subtitle": "AppStarting · 后台运行",
+      "roles": [
+        "AppStarting"
+      ],
+      "role_label": "AppStarting",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 12,
+      "jiffies": 7,
+      "delay_ms": 116.667,
+      "duration_ms": 1400.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        1,
+        1
+      ],
+      "master_hotspot": [
+        2,
+        2
+      ],
+      "hotspot": [
+        1,
+        1
+      ],
+      "note": "箭头停在左上，右下紫猫迈着小短腿巡游；右上三点加载灯轮流亮起，像在后台悄悄忙。",
+      "motion": "紫猫的小短腿一左一右地换步，三点加载灯一亮一灭；轻快、不打扰。12 帧一轮约 1.40 秒。",
+      "tip": "后台运行的 AppStarting：小步走起来，三点加载灯闪呀闪。",
+      "tags": [
+        "小步快走",
+        "三点加载"
+      ],
+      "preview_files": [
+        "preview_assets/working/working_00.png",
+        "preview_assets/working/working_01.png",
+        "preview_assets/working/working_02.png",
+        "preview_assets/working/working_03.png",
+        "preview_assets/working/working_04.png",
+        "preview_assets/working/working_05.png",
+        "preview_assets/working/working_06.png",
+        "preview_assets/working/working_07.png",
+        "preview_assets/working/working_08.png",
+        "preview_assets/working/working_09.png",
+        "preview_assets/working/working_10.png",
+        "preview_assets/working/working_11.png"
+      ],
+      "master_files": [
+        "master_assets/working/working_00.png",
+        "master_assets/working/working_01.png",
+        "master_assets/working/working_02.png",
+        "master_assets/working/working_03.png",
+        "master_assets/working/working_04.png",
+        "master_assets/working/working_05.png",
+        "master_assets/working/working_06.png",
+        "master_assets/working/working_07.png",
+        "master_assets/working/working_08.png",
+        "master_assets/working/working_09.png",
+        "master_assets/working/working_10.png",
+        "master_assets/working/working_11.png"
+      ],
+      "poster_frame": 0,
+      "badge": "12 帧 · 动态",
+      "tag": ".ani · 12 帧",
+      "fmt": ".ani · 12 帧 · 116.667 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "busy",
+      "index": 4,
+      "filename": "04_busy.ani",
+      "title": "猫饼小憩 · 系统忙",
+      "short": "猫饼小憩",
+      "subtitle": "Wait · 系统忙",
+      "roles": [
+        "Wait"
+      ],
+      "role_label": "Wait",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 16,
+      "jiffies": 9,
+      "delay_ms": 150.0,
+      "duration_ms": 2400.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "紫猫缩成一张圆滚滚的猫饼，慢悠悠地呼吸；头顶飘起小 Z 和三点微光，等得一点也不焦躁。",
+      "motion": "猫饼一鼓一鼓地呼吸，三颗小点轮流亮；Z 字从右上轻轻飘起、落下。16 帧一轮 2.4 秒。",
+      "tip": "点「开始打盹」，让猫饼接管整块舞台 2.4 秒：它会呼吸、冒 Z，再慢慢醒过来。",
+      "tags": [
+        "猫饼呼吸",
+        "轻飘 Z"
+      ],
+      "preview_files": [
+        "preview_assets/busy/busy_00.png",
+        "preview_assets/busy/busy_01.png",
+        "preview_assets/busy/busy_02.png",
+        "preview_assets/busy/busy_03.png",
+        "preview_assets/busy/busy_04.png",
+        "preview_assets/busy/busy_05.png",
+        "preview_assets/busy/busy_06.png",
+        "preview_assets/busy/busy_07.png",
+        "preview_assets/busy/busy_08.png",
+        "preview_assets/busy/busy_09.png",
+        "preview_assets/busy/busy_10.png",
+        "preview_assets/busy/busy_11.png",
+        "preview_assets/busy/busy_12.png",
+        "preview_assets/busy/busy_13.png",
+        "preview_assets/busy/busy_14.png",
+        "preview_assets/busy/busy_15.png"
+      ],
+      "master_files": [
+        "master_assets/busy/busy_00.png",
+        "master_assets/busy/busy_01.png",
+        "master_assets/busy/busy_02.png",
+        "master_assets/busy/busy_03.png",
+        "master_assets/busy/busy_04.png",
+        "master_assets/busy/busy_05.png",
+        "master_assets/busy/busy_06.png",
+        "master_assets/busy/busy_07.png",
+        "master_assets/busy/busy_08.png",
+        "master_assets/busy/busy_09.png",
+        "master_assets/busy/busy_10.png",
+        "master_assets/busy/busy_11.png",
+        "master_assets/busy/busy_12.png",
+        "master_assets/busy/busy_13.png",
+        "master_assets/busy/busy_14.png",
+        "master_assets/busy/busy_15.png"
+      ],
+      "poster_frame": 0,
+      "badge": "16 帧 · 动态",
+      "tag": ".ani · 16 帧",
+      "fmt": ".ani · 16 帧 · 150 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "precision",
+      "index": 5,
+      "filename": "05_precision.cur",
+      "title": "极简准星 · 精确选择",
+      "short": "极简准星",
+      "subtitle": "Crosshair · 精确选择",
+      "roles": [
+        "Crosshair"
+      ],
+      "role_label": "Crosshair",
+      "kind": "cur",
+      "animated": false,
+      "extra": false,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "由淡紫与深紫方块拼成的极简十字准星，中心一颗深紫菱形；干净、对称、指哪打哪。",
+      "motion": "",
+      "tip": "把鼠标移到舞台的「瞄准」圆靶上：极简准星帮你稳稳对准。",
+      "tags": [
+        "十字准星"
+      ],
+      "preview_files": [
+        "preview_assets/precision/precision.png"
+      ],
+      "master_files": [
+        "master_assets/precision/precision.png"
+      ],
+      "poster_frame": 0,
+      "badge": "极简静态",
+      "tag": ".cur · 静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    },
+    {
+      "key": "text",
+      "index": 6,
+      "filename": "06_text.ani",
+      "title": "猫耳工字 · 文本选择",
+      "short": "猫耳工字",
+      "subtitle": "IBeam · 文本选择",
+      "roles": [
+        "IBeam"
+      ],
+      "role_label": "IBeam",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 12,
+      "jiffies": 10,
+      "delay_ms": 166.667,
+      "duration_ms": 2000.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        6,
+        15
+      ],
+      "master_hotspot": [
+        12,
+        30
+      ],
+      "hotspot": [
+        9,
+        23
+      ],
+      "note": "上下两横带着淡紫高光，像猫耳又像猫爪；紫猫在右边左右阅读、慢眨眼、轻轻点头。",
+      "motion": "工字的上下两横亮着淡紫高光；紫猫左右张望、读得认真，时不时慢眨一下眼。12 帧一轮 2.0 秒。",
+      "tip": "把鼠标移进舞台便签，或直接点进文本框：上下两横会变成猫耳工字。",
+      "tags": [
+        "左右阅读",
+        "慢眨眼"
+      ],
+      "preview_files": [
+        "preview_assets/text/text_00.png",
+        "preview_assets/text/text_01.png",
+        "preview_assets/text/text_02.png",
+        "preview_assets/text/text_03.png",
+        "preview_assets/text/text_04.png",
+        "preview_assets/text/text_05.png",
+        "preview_assets/text/text_06.png",
+        "preview_assets/text/text_07.png",
+        "preview_assets/text/text_08.png",
+        "preview_assets/text/text_09.png",
+        "preview_assets/text/text_10.png",
+        "preview_assets/text/text_11.png"
+      ],
+      "master_files": [
+        "master_assets/text/text_00.png",
+        "master_assets/text/text_01.png",
+        "master_assets/text/text_02.png",
+        "master_assets/text/text_03.png",
+        "master_assets/text/text_04.png",
+        "master_assets/text/text_05.png",
+        "master_assets/text/text_06.png",
+        "master_assets/text/text_07.png",
+        "master_assets/text/text_08.png",
+        "master_assets/text/text_09.png",
+        "master_assets/text/text_10.png",
+        "master_assets/text/text_11.png"
+      ],
+      "poster_frame": 0,
+      "badge": "12 帧 · 动态",
+      "tag": ".ani · 12 帧",
+      "fmt": ".ani · 12 帧 · 166.667 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "handwriting",
+      "index": 7,
+      "filename": "07_handwriting.ani",
+      "title": "执笔猫 · 手写笔迹",
+      "short": "执笔猫",
+      "subtitle": "NWPen · 手写笔迹",
+      "roles": [
+        "NWPen"
+      ],
+      "role_label": "NWPen",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 12,
+      "jiffies": 9,
+      "delay_ms": 150.0,
+      "duration_ms": 1800.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        1,
+        22
+      ],
+      "master_hotspot": [
+        2,
+        44
+      ],
+      "hotspot": [
+        1,
+        33
+      ],
+      "note": "一支斜斜的淡紫细笔从右上落到左下，笔尖停在热点；旁边紫猫低头舔毛、点头陪写。",
+      "motion": "细笔保持斜线，紫猫舔毛、点头、抖耳；像在认真陪你写字。12 帧一轮 1.8 秒。",
+      "tip": "把鼠标移到舞台的签名处：细笔陪你写，紫猫在角落舔毛陪写。",
+      "tags": [
+        "细笔",
+        "舔毛陪写"
+      ],
+      "preview_files": [
+        "preview_assets/handwriting/handwriting_00.png",
+        "preview_assets/handwriting/handwriting_01.png",
+        "preview_assets/handwriting/handwriting_02.png",
+        "preview_assets/handwriting/handwriting_03.png",
+        "preview_assets/handwriting/handwriting_04.png",
+        "preview_assets/handwriting/handwriting_05.png",
+        "preview_assets/handwriting/handwriting_06.png",
+        "preview_assets/handwriting/handwriting_07.png",
+        "preview_assets/handwriting/handwriting_08.png",
+        "preview_assets/handwriting/handwriting_09.png",
+        "preview_assets/handwriting/handwriting_10.png",
+        "preview_assets/handwriting/handwriting_11.png"
+      ],
+      "master_files": [
+        "master_assets/handwriting/handwriting_00.png",
+        "master_assets/handwriting/handwriting_01.png",
+        "master_assets/handwriting/handwriting_02.png",
+        "master_assets/handwriting/handwriting_03.png",
+        "master_assets/handwriting/handwriting_04.png",
+        "master_assets/handwriting/handwriting_05.png",
+        "master_assets/handwriting/handwriting_06.png",
+        "master_assets/handwriting/handwriting_07.png",
+        "master_assets/handwriting/handwriting_08.png",
+        "master_assets/handwriting/handwriting_09.png",
+        "master_assets/handwriting/handwriting_10.png",
+        "master_assets/handwriting/handwriting_11.png"
+      ],
+      "poster_frame": 0,
+      "badge": "12 帧 · 动态",
+      "tag": ".ani · 12 帧",
+      "fmt": ".ani · 12 帧 · 150 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "unavailable",
+      "index": 8,
+      "filename": "08_unavailable.ani",
+      "title": "禁止猫 · 不可用",
+      "short": "禁止猫",
+      "subtitle": "No · 不可用",
+      "roles": [
+        "No"
+      ],
+      "role_label": "No",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 10,
+      "jiffies": 8,
+      "delay_ms": 133.333,
+      "duration_ms": 1333.3,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        8,
+        8
+      ],
+      "master_hotspot": [
+        16,
+        16
+      ],
+      "hotspot": [
+        12,
+        12
+      ],
+      "note": "左边是红圈斜杠的禁止牌，右边紫猫压着飞机耳、轻轻发抖，一副「不行哦」的认真样子。",
+      "motion": "红色禁止牌轻轻晃动；紫猫压着飞机耳，身体和尾巴小幅发抖。10 帧一轮约 1.33 秒。",
+      "tip": "「已打烊」按钮不可点，但鼠标移上去能看清这枚禁止猫：红圈在晃，猫在抖飞机耳。",
+      "tags": [
+        "红禁止符",
+        "飞机耳"
+      ],
+      "preview_files": [
+        "preview_assets/unavailable/unavailable_00.png",
+        "preview_assets/unavailable/unavailable_01.png",
+        "preview_assets/unavailable/unavailable_02.png",
+        "preview_assets/unavailable/unavailable_03.png",
+        "preview_assets/unavailable/unavailable_04.png",
+        "preview_assets/unavailable/unavailable_05.png",
+        "preview_assets/unavailable/unavailable_06.png",
+        "preview_assets/unavailable/unavailable_07.png",
+        "preview_assets/unavailable/unavailable_08.png",
+        "preview_assets/unavailable/unavailable_09.png"
+      ],
+      "master_files": [
+        "master_assets/unavailable/unavailable_00.png",
+        "master_assets/unavailable/unavailable_01.png",
+        "master_assets/unavailable/unavailable_02.png",
+        "master_assets/unavailable/unavailable_03.png",
+        "master_assets/unavailable/unavailable_04.png",
+        "master_assets/unavailable/unavailable_05.png",
+        "master_assets/unavailable/unavailable_06.png",
+        "master_assets/unavailable/unavailable_07.png",
+        "master_assets/unavailable/unavailable_08.png",
+        "master_assets/unavailable/unavailable_09.png"
+      ],
+      "poster_frame": 0,
+      "badge": "10 帧 · 动态",
+      "tag": ".ani · 10 帧",
+      "fmt": ".ani · 10 帧 · 133.333 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "resize_ns",
+      "index": 9,
+      "filename": "09_resize_ns.cur",
+      "title": "双头晶箭 · 垂直调整",
+      "short": "上下晶箭",
+      "subtitle": "SizeNS · 垂直缩放",
+      "roles": [
+        "SizeNS"
+      ],
+      "role_label": "SizeNS",
+      "kind": "cur",
+      "animated": false,
+      "extra": false,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "淡紫双头晶箭，上下指向；深紫描边、浅紫切面、中央一点高光，干净对称。",
+      "motion": "",
+      "tip": "拖上下边框时用的那枚：淡紫双头晶箭，中央就是热点。",
+      "tags": [
+        "上下双头"
+      ],
+      "preview_files": [
+        "preview_assets/resize_ns/resize_ns.png"
+      ],
+      "master_files": [
+        "master_assets/resize_ns/resize_ns.png"
+      ],
+      "poster_frame": 0,
+      "badge": "极简静态",
+      "tag": ".cur · 静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    },
+    {
+      "key": "resize_we",
+      "index": 10,
+      "filename": "10_resize_we.cur",
+      "title": "双头晶箭 · 水平调整",
+      "short": "左右晶箭",
+      "subtitle": "SizeWE · 水平缩放",
+      "roles": [
+        "SizeWE"
+      ],
+      "role_label": "SizeWE",
+      "kind": "cur",
+      "animated": false,
+      "extra": false,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "左右指向的淡紫双头晶箭，与上下版同粗、同高光，横竖一套。",
+      "motion": "",
+      "tip": "拖左右边框时用的那枚：与上下版本同粗、同色。",
+      "tags": [
+        "左右双头"
+      ],
+      "preview_files": [
+        "preview_assets/resize_we/resize_we.png"
+      ],
+      "master_files": [
+        "master_assets/resize_we/resize_we.png"
+      ],
+      "poster_frame": 0,
+      "badge": "极简静态",
+      "tag": ".cur · 静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    },
+    {
+      "key": "resize_nwse",
+      "index": 11,
+      "filename": "11_resize_nwse.cur",
+      "title": "双头晶箭 · 对角 ↖↘",
+      "short": "↖↘ 晶箭",
+      "subtitle": "SizeNWSE · 左上↘右下",
+      "roles": [
+        "SizeNWSE"
+      ],
+      "role_label": "SizeNWSE",
+      "kind": "cur",
+      "animated": false,
+      "extra": false,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "左上—右下走向的淡紫双头晶箭，箭头和杆身都带着浅色高光。",
+      "motion": "",
+      "tip": "抓住舞台便签的右下角把手拖一拖，就轮到这枚 ↖↘ 双头晶箭。",
+      "tags": [
+        "左上↘右下"
+      ],
+      "preview_files": [
+        "preview_assets/resize_nwse/resize_nwse.png"
+      ],
+      "master_files": [
+        "master_assets/resize_nwse/resize_nwse.png"
+      ],
+      "poster_frame": 0,
+      "badge": "极简静态",
+      "tag": ".cur · 静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    },
+    {
+      "key": "resize_nesw",
+      "index": 12,
+      "filename": "12_resize_nesw.cur",
+      "title": "双头晶箭 · 对角 ↗↙",
+      "short": "↗↙ 晶箭",
+      "subtitle": "SizeNESW · 右上↙左下",
+      "roles": [
+        "SizeNESW"
+      ],
+      "role_label": "SizeNESW",
+      "kind": "cur",
+      "animated": false,
+      "extra": false,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "右上—左下走向的淡紫双头晶箭，和 NWSE 成对，把四个斜角都照顾到。",
+      "motion": "",
+      "tip": "↗↙ 对角线的另一半，和 NWSE 成对。",
+      "tags": [
+        "右上↙左下"
+      ],
+      "preview_files": [
+        "preview_assets/resize_nesw/resize_nesw.png"
+      ],
+      "master_files": [
+        "master_assets/resize_nesw/resize_nesw.png"
+      ],
+      "poster_frame": 0,
+      "badge": "极简静态",
+      "tag": ".cur · 静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    },
+    {
+      "key": "move",
+      "index": 13,
+      "filename": "13_move.ani",
+      "title": "四向星标 · 移动元素",
+      "short": "四向星标",
+      "subtitle": "SizeAll · 移动元素",
+      "roles": [
+        "SizeAll"
+      ],
+      "role_label": "SizeAll",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 8,
+      "jiffies": 9,
+      "delay_ms": 150.0,
+      "duration_ms": 1200.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        8,
+        8
+      ],
+      "master_hotspot": [
+        16,
+        16
+      ],
+      "hotspot": [
+        12,
+        12
+      ],
+      "note": "四支淡紫箭头围成十字；紫猫被拎起前爪，两条腿在下面晃晃悠悠，偶尔开心地张开爪子。",
+      "motion": "四向箭头稳稳张开；紫猫被拎起来一荡一荡，偶尔开心地张爪。8 帧一轮 1.2 秒。",
+      "tip": "按住舞台里那颗「拖我」小星拖一拖：四向星标跟着你走。",
+      "tags": [
+        "四向箭头",
+        "拎起垂腿"
+      ],
+      "preview_files": [
+        "preview_assets/move/move_00.png",
+        "preview_assets/move/move_01.png",
+        "preview_assets/move/move_02.png",
+        "preview_assets/move/move_03.png",
+        "preview_assets/move/move_04.png",
+        "preview_assets/move/move_05.png",
+        "preview_assets/move/move_06.png",
+        "preview_assets/move/move_07.png"
+      ],
+      "master_files": [
+        "master_assets/move/move_00.png",
+        "master_assets/move/move_01.png",
+        "master_assets/move/move_02.png",
+        "master_assets/move/move_03.png",
+        "master_assets/move/move_04.png",
+        "master_assets/move/move_05.png",
+        "master_assets/move/move_06.png",
+        "master_assets/move/move_07.png"
+      ],
+      "poster_frame": 0,
+      "badge": "8 帧 · 动态",
+      "tag": ".ani · 8 帧",
+      "fmt": ".ani · 8 帧 · 150 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "alternate",
+      "index": 14,
+      "filename": "14_alternate.ani",
+      "title": "仰头期待 · 候选选择",
+      "short": "仰头期待",
+      "subtitle": "UpArrow · 候选选择",
+      "roles": [
+        "UpArrow"
+      ],
+      "role_label": "UpArrow",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 10,
+      "jiffies": 10,
+      "delay_ms": 166.667,
+      "duration_ms": 1666.7,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        7,
+        2
+      ],
+      "master_hotspot": [
+        14,
+        4
+      ],
+      "hotspot": [
+        11,
+        3
+      ],
+      "note": "左上是一支胖胖的向上箭头，右下紫猫仰起头、睁大眼，尾巴轻轻摆动，像在等你的选择。",
+      "motion": "向上箭头亭亭玉立；紫猫期待地仰头、抖耳、慢慢眨眼。10 帧一轮约 1.67 秒。",
+      "tip": "候选列表里用的 UpArrow：向上箭头和仰头张望的紫猫一起等你选择。",
+      "tags": [
+        "向上箭头",
+        "仰头盯"
+      ],
+      "preview_files": [
+        "preview_assets/alternate/alternate_00.png",
+        "preview_assets/alternate/alternate_01.png",
+        "preview_assets/alternate/alternate_02.png",
+        "preview_assets/alternate/alternate_03.png",
+        "preview_assets/alternate/alternate_04.png",
+        "preview_assets/alternate/alternate_05.png",
+        "preview_assets/alternate/alternate_06.png",
+        "preview_assets/alternate/alternate_07.png",
+        "preview_assets/alternate/alternate_08.png",
+        "preview_assets/alternate/alternate_09.png"
+      ],
+      "master_files": [
+        "master_assets/alternate/alternate_00.png",
+        "master_assets/alternate/alternate_01.png",
+        "master_assets/alternate/alternate_02.png",
+        "master_assets/alternate/alternate_03.png",
+        "master_assets/alternate/alternate_04.png",
+        "master_assets/alternate/alternate_05.png",
+        "master_assets/alternate/alternate_06.png",
+        "master_assets/alternate/alternate_07.png",
+        "master_assets/alternate/alternate_08.png",
+        "master_assets/alternate/alternate_09.png"
+      ],
+      "poster_frame": 0,
+      "badge": "10 帧 · 动态",
+      "tag": ".ani · 10 帧",
+      "fmt": ".ani · 10 帧 · 166.667 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "link",
+      "index": 15,
+      "filename": "15_link.ani",
+      "title": "指尖轻点 · 链接选择",
+      "short": "指尖轻点",
+      "subtitle": "Hand · 链接选择",
+      "roles": [
+        "Hand"
+      ],
+      "role_label": "Hand",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 10,
+      "jiffies": 8,
+      "delay_ms": 133.333,
+      "duration_ms": 1333.3,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        6,
+        2
+      ],
+      "master_hotspot": [
+        12,
+        4
+      ],
+      "hotspot": [
+        9,
+        3
+      ],
+      "note": "左上是白色像素小手，右下紫猫开心地摇着尾巴；灵感来的时候，右上还会弹出一颗大星。",
+      "motion": "小手上下轻点，紫猫开心地晃尾巴、眨眼；偶尔弹出一颗大星。10 帧一轮约 1.33 秒。",
+      "tip": "鼠标移到导航、按钮和「摸摸小猫」上：小手轻点，紫猫晃尾巴，一颗大星会亮起来。",
+      "tags": [
+        "手势轻点",
+        "开心弹跳"
+      ],
+      "preview_files": [
+        "preview_assets/link/link_00.png",
+        "preview_assets/link/link_01.png",
+        "preview_assets/link/link_02.png",
+        "preview_assets/link/link_03.png",
+        "preview_assets/link/link_04.png",
+        "preview_assets/link/link_05.png",
+        "preview_assets/link/link_06.png",
+        "preview_assets/link/link_07.png",
+        "preview_assets/link/link_08.png",
+        "preview_assets/link/link_09.png"
+      ],
+      "master_files": [
+        "master_assets/link/link_00.png",
+        "master_assets/link/link_01.png",
+        "master_assets/link/link_02.png",
+        "master_assets/link/link_03.png",
+        "master_assets/link/link_04.png",
+        "master_assets/link/link_05.png",
+        "master_assets/link/link_06.png",
+        "master_assets/link/link_07.png",
+        "master_assets/link/link_08.png",
+        "master_assets/link/link_09.png"
+      ],
+      "poster_frame": 0,
+      "badge": "10 帧 · 动态",
+      "tag": ".ani · 10 帧",
+      "fmt": ".ani · 10 帧 · 133.333 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "pin",
+      "index": 16,
+      "filename": "16_pin.ani",
+      "title": "细图钉 · 位置选择",
+      "short": "细图钉",
+      "subtitle": "Pin · 位置选择",
+      "roles": [
+        "Pin"
+      ],
+      "role_label": "Pin",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 8,
+      "jiffies": 10,
+      "delay_ms": 166.667,
+      "duration_ms": 1333.3,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        7,
+        17
+      ],
+      "master_hotspot": [
+        14,
+        34
+      ],
+      "hotspot": [
+        11,
+        25
+      ],
+      "note": "一枚淡紫细图钉，针尖稳稳指向下方；右下紫猫跟着轻轻一蹦、眨眨眼。",
+      "motion": "图钉轻轻上下一跳，紫猫跟着蹦一下、眨眼、抖耳。8 帧一轮约 1.33 秒。",
+      "tip": "位置选择 Pin：图钉轻轻一蹦，紫猫跟着点头。",
+      "tags": [
+        "细图钉",
+        "轻跳眨眼"
+      ],
+      "preview_files": [
+        "preview_assets/pin/pin_00.png",
+        "preview_assets/pin/pin_01.png",
+        "preview_assets/pin/pin_02.png",
+        "preview_assets/pin/pin_03.png",
+        "preview_assets/pin/pin_04.png",
+        "preview_assets/pin/pin_05.png",
+        "preview_assets/pin/pin_06.png",
+        "preview_assets/pin/pin_07.png"
+      ],
+      "master_files": [
+        "master_assets/pin/pin_00.png",
+        "master_assets/pin/pin_01.png",
+        "master_assets/pin/pin_02.png",
+        "master_assets/pin/pin_03.png",
+        "master_assets/pin/pin_04.png",
+        "master_assets/pin/pin_05.png",
+        "master_assets/pin/pin_06.png",
+        "master_assets/pin/pin_07.png"
+      ],
+      "poster_frame": 0,
+      "badge": "8 帧 · 动态",
+      "tag": ".ani · 8 帧",
+      "fmt": ".ani · 8 帧 · 166.667 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "person",
+      "index": 17,
+      "filename": "17_person.ani",
+      "title": "紫猫全身 · 联系人",
+      "short": "紫猫全身",
+      "subtitle": "Person · 联系人",
+      "roles": [
+        "Person"
+      ],
+      "role_label": "Person",
+      "kind": "ani",
+      "animated": true,
+      "extra": false,
+      "frames": 14,
+      "jiffies": 10,
+      "delay_ms": 166.667,
+      "duration_ms": 2333.3,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        16,
+        16
+      ],
+      "master_hotspot": [
+        32,
+        32
+      ],
+      "hotspot": [
+        24,
+        24
+      ],
+      "note": "只有紫猫自己：紫猫全身坐姿，先歪头、舔毛，再开心地眯眼，安安静静陪着你。",
+      "motion": "紫猫独自坐在中央：眨眼、抖耳、舔毛、轻轻摇摆，最后开心眯眼。14 帧一轮约 2.33 秒。",
+      "tip": "联系人 Person：让紫猫单独陪你，舔舔毛、歪歪头。",
+      "tags": [
+        "紫猫全身",
+        "舔毛摇尾"
+      ],
+      "preview_files": [
+        "preview_assets/person/person_00.png",
+        "preview_assets/person/person_01.png",
+        "preview_assets/person/person_02.png",
+        "preview_assets/person/person_03.png",
+        "preview_assets/person/person_04.png",
+        "preview_assets/person/person_05.png",
+        "preview_assets/person/person_06.png",
+        "preview_assets/person/person_07.png",
+        "preview_assets/person/person_08.png",
+        "preview_assets/person/person_09.png",
+        "preview_assets/person/person_10.png",
+        "preview_assets/person/person_11.png",
+        "preview_assets/person/person_12.png",
+        "preview_assets/person/person_13.png"
+      ],
+      "master_files": [
+        "master_assets/person/person_00.png",
+        "master_assets/person/person_01.png",
+        "master_assets/person/person_02.png",
+        "master_assets/person/person_03.png",
+        "master_assets/person/person_04.png",
+        "master_assets/person/person_05.png",
+        "master_assets/person/person_06.png",
+        "master_assets/person/person_07.png",
+        "master_assets/person/person_08.png",
+        "master_assets/person/person_09.png",
+        "master_assets/person/person_10.png",
+        "master_assets/person/person_11.png",
+        "master_assets/person/person_12.png",
+        "master_assets/person/person_13.png"
+      ],
+      "poster_frame": 0,
+      "badge": "14 帧 · 动态",
+      "tag": ".ani · 14 帧",
+      "fmt": ".ani · 14 帧 · 166.667 ms/帧",
+      "sizes_label": "64 × 64 px 帧 · 48 档显示"
+    },
+    {
+      "key": "arrow_static",
+      "index": 18,
+      "filename": "01_arrow_static.cur",
+      "title": "静态主指针 · 可选",
+      "short": "静态主指针",
+      "subtitle": "Arrow · 无动画可选",
+      "roles": [],
+      "role_label": "Arrow · 可选静态替换",
+      "kind": "cur",
+      "animated": false,
+      "extra": true,
+      "frames": 1,
+      "jiffies": 0,
+      "delay_ms": 0.0,
+      "duration_ms": 0.0,
+      "logical_size": 32,
+      "master_size": 64,
+      "display_size": 48,
+      "logical_hotspot": [
+        1,
+        1
+      ],
+      "master_hotspot": [
+        2,
+        2
+      ],
+      "hotspot": [
+        1,
+        1
+      ],
+      "note": "和主指针同样的构图与位置，只是停在首帧：箭头在左上，紫猫安静地蹲在右下。喜欢安静就选它。",
+      "motion": "",
+      "tip": "可选的无动画主指针：箭头在左上，紫猫安静地蹲在右下，热点同样是 (1, 1)。",
+      "tags": [
+        "可选无动画版"
+      ],
+      "preview_files": [
+        "preview_assets/arrow_static/arrow_static.png"
+      ],
+      "master_files": [
+        "master_assets/arrow_static/arrow_static.png"
+      ],
+      "poster_frame": 0,
+      "badge": "可选静态",
+      "tag": ".cur · 可选静态",
+      "fmt": ".cur · 32/64 双档",
+      "sizes_label": "32 / 64 双档 · 48 档显示"
+    }
+  ]
+}
